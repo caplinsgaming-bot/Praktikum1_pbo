@@ -6,7 +6,7 @@ require('./Praktikum1.php');
 use Pbo\Marketplace\Produk;
 
 //object
-$produk = new produk();
+$produk = new Produk();
 
 $produk->setkode('P0001')->setNama('Laptop')->setHarga(10000000)->setStok(5);
 
